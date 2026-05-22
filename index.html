@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicio Nacional de Aduanas - Iniciar Sesión</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Fondo con azul y logos sutiles -->
+  <div class="background-overlay"></div>
+
+  <div class="login-container">
+    <div class="login-box">
+
+      <!-- Logo -->
+      <div class="logo">
+        <img src="img/logo.jpg" alt="Servicio Nacional de Aduanas">
+      </div>
+
+      <h2 class="title">Iniciar Sesión</h2>
+
+      <form id="loginForm">
+        <div class="input-group">
+          <i class="fa-regular fa-user left-icon"></i>
+          <input type="text" id="username" placeholder="Usuario" required>
+        </div>
+
+        <div class="input-group">
+          <i class="fa-solid fa-lock left-icon"></i>
+          <input type="password" id="password" placeholder="Contraseña" required>
+          <i class="fa-regular fa-eye right-icon" id="togglePassword"></i>
+        </div>
+
+        <button type="submit" class="login-btn" id="loginBtn">
+          INGRESAR
+        </button>
+      </form>
+
+      <div class="forgot">
+        <a href="#">¿Olvidó su contraseña?</a>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

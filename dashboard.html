@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Panel Aduanero</title>
+
+  <!-- ICONOS -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- FUENTE -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+<!-- FONDO -->
+<div class="background-overlay"></div>
+
+<div class="dashboard-container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="logo">
+      <img src="img/logo_editado.png" alt="Aduanas">
+    </div>
+
+    <h2>Portal Aduanero</h2>
+
+    <ul class="menu">
+
+      <li class="active">
+        <i class="fa-solid fa-file-lines"></i>
+        Formulario Aduanero
+      </li>
+
+    </ul>
+
+  </aside>
+
+  <!-- CONTENIDO -->
+  <main class="main-content">
+
+    <!-- TOPBAR -->
+    <div class="topbar">
+
+      <h1>Formulario de Ingreso</h1>
+
+      <div class="user-box">
+        <i class="fa-solid fa-user"></i>
+        Usuario
+      </div>
+
+    </div>
+
+    <!-- CARD -->
+    <div class="card">
+
+      <form id="travelForm">
+
+        <!-- GRID PRINCIPAL -->
+        <div class="grid">
+
+          <div class="input-group">
+            <label>Nombre Completo</label>
+            <input type="text" id="mainName" required>
+          </div>
+
+          <div class="input-group">
+            <label>RUN / Pasaporte</label>
+            <input type="text" id="mainRun" required>
+          </div>
+
+          <div class="input-group">
+            <label>Fecha de Nacimiento</label>
+            <input type="date" id="mainBirth">
+          </div>
+
+          <div class="input-group">
+            <label>País de Origen</label>
+            <input type="text" id="mainCountry">
+          </div>
+
+          <div class="input-group">
+            <label>Patente Vehículo</label>
+            <input type="text" id="mainPlate">
+          </div>
+
+        </div>
+
+        <!-- DECLARACIÓN SAG -->
+        <div class="section">
+
+          <h3>Declaración SAG</h3>
+
+          <label class="check">
+            <input type="checkbox">
+            Transporta alimentos
+          </label>
+
+          <label class="check">
+            <input type="checkbox">
+            Transporta mascotas
+          </label>
+
+        </div>
+
+        <!-- BOTONES DINÁMICOS -->
+        <div class="dynamic-buttons">
+
+          <button type="button" id="addTraveler">
+            + Agregar acompañante
+          </button>
+
+          <button type="button" id="addMinor">
+            + Agregar menor de edad
+          </button>
+
+          <button type="button" id="addPet">
+            + Agregar mascota
+          </button>
+
+        </div>
+
+        <!-- CONTENEDORES -->
+        <div id="travelersContainer"></div>
+
+        <div id="minorsContainer"></div>
+
+        <div id="petsContainer"></div>
+
+        <!-- BOTÓN -->
+        <button type="submit" class="submit-btn">
+          Validar Información
+        </button>
+
+      </form>
+
+      <!-- RESULTADO -->
+      <div class="result-box" id="resultBox">
+
+        <h2>Resumen de Declaración</h2>
+
+        <div id="summaryContent"></div>
+
+        <div class="validation-status">
+
+          <p>✔ Validación PDI aprobada</p>
+
+          <p>✔ Validación SAG aprobada</p>
+
+        </div>
+
+        <!-- QR -->
+        <div id="qrcode"></div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+</div>
+
+<!-- LIBRERÍA QR -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<!-- JS -->
+<script src="dashboard.js"></script>
+
+</body>
+</html>
